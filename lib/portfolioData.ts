@@ -22,6 +22,211 @@ export interface PortfolioProject {
 
 export const portfolioData: PortfolioProject[] = [
   {
+    id: 35,
+    slug: "pixel-party",
+    title: "Pixel Party",
+    category: "Coming Soon",
+    image: "/images/pixel-party/pixel-party-thumb.webp",
+    imageAlt: "Pixel Party title above a pixel-art house party at night",
+    description:
+      "Twelve free party games for one room of people, each playing on their own phone. Join with a code or QR code - no app and no sign-up.",
+    technologies: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Supabase",
+      "Tailwind CSS 4",
+      "PostgreSQL",
+      "Zod",
+      "Vitest",
+      "Playwright",
+    ],
+    liveLink: "",
+    githubLink: "",
+    details: {
+      video: "",
+      challenge:
+        "Let a room full of people play together instantly on their own phones, keep every screen in step, and make sure nobody can uncover a secret role, word or answer.",
+      solution:
+        "Built a server-side game engine where each phone only ever receives its own filtered view of the game. Supabase Realtime tells phones when something has changed, with polling as a fallback, and versioned saves stop simultaneous moves overwriting each other.",
+      features: [
+        "Twelve games, including Mafia, Imposter, Charades, Quiz Night and Pixel Duel",
+        "Join by five-letter code or QR code, with no accounts",
+        "Party Mode that links games together with a running leaderboard and a finale",
+        "TV Mode that shows the game on a big screen without revealing anyone's secrets",
+        "Live emotes, animated pixel characters and sounds generated in the browser",
+        "Reduced-motion support throughout",
+        "Automated tests for rules and secrecy, plus multi-browser end-to-end tests",
+      ],
+      images: [
+        "/images/pixel-party/pixel-party-1.webp",
+        "/images/pixel-party/pixel-party-2.webp",
+      ],
+    },
+  },
+  {
+    id: 34,
+    slug: "wristguard-london",
+    title: "WristGuard London",
+    category: "",
+    image: "/images/wristguard/wristguard-thumb.webp",
+    imageAlt: "White-gloved hands holding a luxury watch at a workbench",
+    description:
+      "Website for a London studio that hand-fits invisible protection film to luxury watches, with a fully editable CMS and a guided enquiry form.",
+    technologies: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Sanity CMS",
+      "Tailwind CSS 4",
+      "Motion",
+      "Resend",
+      "Upstash Redis",
+      "Cloudflare Turnstile",
+      "Playwright",
+      "GitHub Actions",
+    ],
+    liveLink: "https://wristguard.london",
+    githubLink: "",
+    details: {
+      video: "",
+      challenge:
+        "Give an appointment-only studio a site that feels as considered as the watches it protects, that the owners can edit themselves, and that turns visitors into enquiries.",
+      solution:
+        "Built a Next.js site on Sanity where every page is made of sections the owners can add, remove and reorder with click-to-edit previews. A three-step form sends enquiries straight to the studio, with a branded confirmation for the customer.",
+      features: [
+        "Section-based pages and a Sanity Studio built into the site",
+        "Three-step enquiry form with branded emails and WhatsApp, call and email replies",
+        "Brand pages covering the watches the studio protects",
+        "Case studies with before-and-after comparisons",
+        "Spam protection with Turnstile, a honeypot and rate limiting",
+        "Strict content security policy and security headers",
+        "Structured data, sitemap and generated social sharing images",
+        "Automated type, unit, end-to-end, Lighthouse and security checks",
+      ],
+      images: [
+        "/images/wristguard/wristguard-1.webp",
+        "/images/wristguard/wristguard-2.webp",
+        "/images/wristguard/wristguard-3.webp",
+        "/images/wristguard/wristguard-4.webp",
+      ],
+    },
+  },
+  {
+    id: 33,
+    slug: "mylo-events-portal",
+    title: "Mylo",
+    category: "Air Business",
+    image: "/images/air-business/mylo.webp",
+    imageAlt: "Illustration of a Kanban task board",
+    description:
+      "Events portal for Air Business that takes an event from quote and sign-off through to the team on the ground.",
+    technologies: [
+      "NestJS",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "MySQL",
+      "Docker",
+      "Azure",
+    ],
+    liveLink: "",
+    githubLink: "",
+    details: {
+      video: "",
+      challenge:
+        "Bring quoting, approvals, planning and on-site work for events into one place, for both office teams and operators working from their phones.",
+      solution:
+        "Delivered quoting with PDF documents and digital sign-off, a shared task board for planning, and a phone-first app for operators, with real-time notifications keeping everyone up to date.",
+      features: [
+        "Quotes and PDF documents with digital sign-off",
+        "Kanban board for planning and tracking tasks",
+        "Phone-first operator app with photo capture and QR labels",
+        "Real-time notifications",
+        "Role-based access control and audit logging",
+        "Delivered across releases 1.4 to 1.5.6, with user acceptance testing",
+      ],
+      images: [],
+    },
+  },
+  {
+    id: 32,
+    slug: "vas-virtual-address-system",
+    title: "VAS",
+    category: "Air Business",
+    image: "/images/air-business/vas.webp",
+    imageAlt: "Illustration of a parcel connected to delivery points",
+    description:
+      "Virtual Address System for Air Business: a logistics platform that handles parcels and the payments behind them, with a white-label portal for postal operators.",
+    technologies: [
+      "NestJS",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "MySQL",
+      "Docker",
+      "Azure",
+      "Stripe",
+      "SendGrid",
+    ],
+    liveLink: "",
+    githubLink: "",
+    details: {
+      video: "",
+      challenge:
+        "Connect parcel handling to accurate pricing and payment, and give postal operators a portal that works under their own brand and in their customers' languages.",
+      solution:
+        "Built the revenue flow end to end, from rate cards and duties pricing to Stripe payments and automated payment chasing. Now building a multi-tenant consumer portal on top of it.",
+      features: [
+        "Stripe payments with an automated payment-chasing service",
+        "Per-company rate cards, with duties and taxes included in pricing",
+        "Parcel consolidation, return and redirect flows",
+        "SendGrid email and webhooks",
+        "In progress: a white-label, multi-language consumer portal with sign-up, tracking, pre-alerts, live pricing and billing",
+        "Consumer portal designed mobile-first to WCAG 2.1 AA, and structured for search and AI answer engines",
+        "Role-based access control and audit logging",
+      ],
+      images: [],
+    },
+  },
+  {
+    id: 31,
+    slug: "control-tower",
+    title: "Control Tower",
+    category: "Air Business",
+    image: "/images/air-business/control-tower.webp",
+    imageAlt: "Illustration of a dashboard with charts",
+    description:
+      "Operational dashboards for Air Business, built from configurable widgets and a refreshed design system.",
+    technologies: [
+      "NestJS",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "MySQL",
+      "Docker",
+      "Azure",
+    ],
+    liveLink: "",
+    githubLink: "",
+    details: {
+      video: "",
+      challenge:
+        "Give operational teams clear dashboards without building every new view from scratch.",
+      solution:
+        "Designed a widget architecture driven by configuration and APIs, so charts, maps and counts can be combined into new dashboards, and led an overhaul of the interface and design system.",
+      features: [
+        "Config-driven, API-driven widget architecture",
+        "Chart, map and count widgets for operational data",
+        "Full interface and design system overhaul",
+      ],
+      images: [],
+    },
+  },
+  {
   id: 30,
   slug: "klam",
   title: "Klam",
@@ -257,8 +462,8 @@ export const portfolioData: PortfolioProject[] = [
     title: "Mello",
     category: "",
     image:
-      "https://www.teamplate.io/wp-content/uploads/2024/12/shutterstock_2289836763-1.jpg",
-    imageAlt: "Mello Trello-style project management board UI",
+      "/images/mello/mello.jpg",
+    imageAlt: "Team moving sticky notes across a To Do, In Progress and Done board",
     description:
       "Fullstack Trello-style project management app with drag-and-drop boards, authentication, dashboards, and billing, built as a modern task workflow clone.",
     technologies: [
@@ -355,8 +560,8 @@ export const portfolioData: PortfolioProject[] = [
     title: "Ardent Data Centers",
     category: "",
     image:
-      "https://ardentdc.com/hs-fs/hubfs/ND_Modular_DC_Stills_04%20(1).jpg?name=ND_Modular_DC_Stills_04%20(1).jpg",
-    imageAlt: "Ardent Data Centers' Data Server Machines",
+      "/images/ardent-data-centers/ardent-dc.webp",
+    imageAlt: "Rows of server cabinets inside a data centre",
     description:
       "Created and managed web platform for Ardent Data Centers, with enhanced CMS, forms, campaigns, and analytics.",
     technologies: [
@@ -390,11 +595,9 @@ export const portfolioData: PortfolioProject[] = [
       images: [
         "https://ardentdc.com/hubfs/Data%20Center%20orange%20v2.webp",
         "/images/ardent-data-centers/adc-1.png",
-        "https://cdn.digitalisationworld.com/uploads/images/b30b9481cce7cc3c4abff43ef558a582f3e07bb221ccf5b4.jpg",
         "/images/ardent-data-centers/adc-2.png",
         "/images/ardent-data-centers/adc-3.png",
         "/images/ardent-data-centers/adc-4.png",
-        "https://ardentdc.com/hs-fs/hubfs/Northern_Data_Pittsburgh_VR_01_shot1.jpg?width=1200&height=677&name=Northern_Data_Pittsburgh_VR_01_shot1.jpg",
         "/images/ardent-data-centers/adc-5.png",
 
         "/images/ardent-data-centers/adc-6.png",
@@ -1097,8 +1300,8 @@ export const portfolioData: PortfolioProject[] = [
     title: "Giki Frontend Challenge",
     category: "",
     image:
-      "https://giki.earth/wp-content/uploads/2024/02/Homepage-images-500x500-1.png",
-    imageAlt: "Giki frontend challenge React marketing layout",
+      "/images/giki/giki-1.png",
+    imageAlt: "Giki frontend challenge page showing a carbon footprint total and targets",
     description:
       "Frontend interview task for Giki built with React, TypeScript, TailwindCSS, and tests, deployed via Vercel.",
     technologies: [

@@ -1,6 +1,8 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import Link from 'next/link';
+import { BRIEF_STORAGE_KEY } from '@/lib/contact';
 
 interface ServiceOpt { value: string; price: number; }
 interface MultOpt { value: string; mult: number; subtitle: string; }
@@ -58,7 +60,7 @@ export default function PriceEstimator() {
 
   const hasSelection = services.length > 0;
 
-  const mailtoBody = useMemo(() => {
+  const brief = useMemo(() => {
     const lines = [
       'Hi Milinda,',
       '',
@@ -73,11 +75,11 @@ export default function PriceEstimator() {
       '',
       'Happy to chat - when would suit you?',
     ];
-    return encodeURIComponent(lines.join('\n'));
+    return lines.join('\n');
   }, [services, size, timeline, addons, result, hasSelection]);
 
   return (
-    <div className="grid grid-cols-1 lg:[grid-template-columns:1.35fr_.85fr] gap-8 items-start">
+    <div className="grid grid-cols-1 lg:grid-cols-[1.35fr_.85fr] gap-8 items-start">
       {/* Form */}
       <form className="flex flex-col gap-9" onSubmit={(e) => e.preventDefault()}>
         {/* Q1 */}
@@ -197,13 +199,20 @@ export default function PriceEstimator() {
           )}
         </div>
 
-        <a
-          href={`mailto:milindapds@hotmail.com?subject=${encodeURIComponent('New project brief')}&body=${mailtoBody}`}
-          className="block text-center bg-white text-ink-900 px-5 py-3.5 rounded-sm font-mono uppercase mt-3 hover:-translate-y-0.5 transition-transform"
+        <Link
+          href="/contact"
+          onClick={() => {
+            try {
+              sessionStorage.setItem(BRIEF_STORAGE_KEY, brief);
+            } catch {
+              // Storage can be blocked; the form still opens, just without the brief.
+            }
+          }}
+          className="block text-center bg-white text-ink-900 px-5 py-3.5 rounded-xs font-mono uppercase mt-3 hover:-translate-y-0.5 transition-transform"
           style={{ fontSize: 12, letterSpacing: '.08em' }}
         >
           Send me this brief
-        </a>
+        </Link>
         <p className="text-xs text-ink-400 mt-4 leading-relaxed">
           Ballpark only - final quotes depend on scope and detail. No commitment; this just gives us a shared starting point.
         </p>
@@ -245,7 +254,7 @@ function Opt({
 }) {
   return (
     <label
-      className={`relative flex items-center justify-between gap-2 cursor-pointer select-none px-4 py-3 border rounded-sm transition-all ${
+      className={`relative flex items-center justify-between gap-2 cursor-pointer select-none px-4 py-3 border rounded-xs transition-all ${
         checked
           ? 'border-accent-500 bg-accent-100'
           : 'border-ink-200 bg-white hover:border-ink-400'

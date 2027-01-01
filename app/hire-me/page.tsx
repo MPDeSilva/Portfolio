@@ -57,7 +57,7 @@ export default function HireMePage() {
     <>
       {/* HERO */}
       <section className="wrap" style={{ paddingBlock: 'clamp(3rem, 7vw, 6rem) clamp(2.5rem, 6vw, 5rem)' }}>
-        <div className="grid grid-cols-1 lg:[grid-template-columns:1.15fr_.85fr] gap-10 lg:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_.85fr] gap-10 lg:gap-16 items-center">
           <div>
             <Reveal as="span" className="inline-flex items-center gap-2 font-mono text-ink-500 mb-5" style={{ fontSize: 14 }}>
               <span className="inline-block" style={{ animation: 'wave 2.4s ease-in-out infinite', transformOrigin: '70% 70%' }}>
@@ -79,7 +79,7 @@ export default function HireMePage() {
             <Reveal delay={240} className="mt-8 flex gap-5 items-center flex-wrap">
               <Link
                 href="#estimate"
-                className="bg-ink-900 text-paper px-7 py-3.5 rounded-sm font-mono uppercase hover:bg-ink-700 transition-colors"
+                className="bg-ink-900 text-paper px-7 py-3.5 rounded-xs font-mono uppercase hover:bg-ink-700 transition-colors"
                 style={{ fontSize: 12, letterSpacing: '.08em' }}
               >
                 Get a price estimate
@@ -133,7 +133,7 @@ export default function HireMePage() {
                 style={{ padding: 'clamp(1.5rem, 3vw, 2.2rem)' }}
               >
                 <div
-                  className="w-10 h-10 rounded-sm bg-accent-100 text-accent-500 grid place-items-center font-heading mb-4"
+                  className="w-10 h-10 rounded-xs bg-accent-100 text-accent-500 grid place-items-center font-heading mb-4"
                   style={{ fontSize: '1.3rem' }}
                 >
                   {w.ic}
@@ -218,7 +218,7 @@ export default function HireMePage() {
 
       {/* PERSONAL NOTE */}
       <section className="border-t border-ink-200 section-pad">
-        <div className="wrap grid grid-cols-1 lg:[grid-template-columns:.8fr_1.2fr] gap-10 lg:gap-14 items-center">
+        <div className="wrap grid grid-cols-1 lg:grid-cols-[.8fr_1.2fr] gap-10 lg:gap-14 items-center">
           <Reveal>
             <div className="relative overflow-hidden rounded-md bg-ink-100 shadow-md" style={{ aspectRatio: '4 / 5' }}>
               <Image

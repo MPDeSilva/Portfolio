@@ -1,7 +1,8 @@
 'use client';
 
-import { useState, FormEvent, ChangeEvent } from 'react';
+import { useEffect, useState, FormEvent, ChangeEvent } from 'react';
 import { motion } from 'framer-motion';
+import { BRIEF_STORAGE_KEY, CONTACT_EMAIL } from '@/lib/contact';
 
 interface FormState {
   name: string;
@@ -9,9 +10,10 @@ interface FormState {
   project: string;
   budget: string;
   message: string;
+  website: string; // honeypot - hidden from people, filled in by bots
 }
 
-const initial: FormState = { name: '', email: '', project: '', budget: '', message: '' };
+const initial: FormState = { name: '', email: '', project: '', budget: '', message: '', website: '' };
 
 const PROJECTS = [
   'Marketing / landing site',
@@ -37,6 +39,17 @@ export default function ContactPage() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'success' | 'error' | null>(null);
 
+  // Pick up the brief handed over by the price estimator on /hire-me.
+  useEffect(() => {
+    try {
+      const brief = sessionStorage.getItem(BRIEF_STORAGE_KEY);
+      if (!brief) return;
+      setFormData((prev) => (prev.message ? prev : { ...prev, message: brief }));
+    } catch {
+      // Storage can be blocked; start with an empty form.
+    }
+  }, []);
+
   const handleChange = (
     e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
@@ -57,6 +70,9 @@ export default function ContactPage() {
       if (response.ok) {
         setSubmitStatus('success');
         setFormData(initial);
+        try {
+          sessionStorage.removeItem(BRIEF_STORAGE_KEY);
+        } catch {}
       } else {
         setSubmitStatus('error');
       }
@@ -101,11 +117,25 @@ export default function ContactPage() {
             onSubmit={handleSubmit}
             className="space-y-8"
           >
+            <div className="hidden" aria-hidden="true">
+              <label htmlFor="website">Leave this field empty</label>
+              <input
+                type="text"
+                id="website"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                value={formData.website}
+                onChange={handleChange}
+              />
+            </div>
+
             <Field label="Name" required htmlFor="name">
               <input
                 type="text"
                 id="name"
                 name="name"
+                maxLength={100}
                 required
                 value={formData.name}
                 onChange={handleChange}
@@ -118,6 +148,7 @@ export default function ContactPage() {
                 type="email"
                 id="email"
                 name="email"
+                maxLength={254}
                 required
                 value={formData.email}
                 onChange={handleChange}
@@ -165,6 +196,7 @@ export default function ContactPage() {
               <textarea
                 id="message"
                 name="message"
+                maxLength={5000}
                 required
                 rows={6}
                 value={formData.message}
@@ -192,18 +224,18 @@ export default function ContactPage() {
               <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="p-4 bg-green-50 text-green-800 rounded-sm"
+                className="p-4 bg-green-50 text-green-800 rounded-xs"
               >
-                Thanks - your message reached me. Check your inbox for a confirmation.
+                Thanks - your message reached me. I&rsquo;ll reply within one business day.
               </motion.div>
             )}
             {submitStatus === 'error' && (
               <motion.div
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="p-4 bg-red-50 text-red-800 rounded-sm"
+                className="p-4 bg-red-50 text-red-800 rounded-xs"
               >
-                Something went wrong. Please try again or email me directly.
+                Something went wrong. Please try again, or message me on LinkedIn.
               </motion.div>
             )}
           </motion.form>
@@ -225,12 +257,16 @@ export default function ContactPage() {
                 >
                   Email
                 </h3>
-                <a
-                  href="mailto:milindapds@hotmail.com"
-                  className="text-ink-700 hover:text-accent-500 transition-colors"
-                >
-                  milindapds@hotmail.com
-                </a>
+                {CONTACT_EMAIL ? (
+                  <a
+                    href={`mailto:${CONTACT_EMAIL}`}
+                    className="text-ink-700 hover:text-accent-500 transition-colors"
+                  >
+                    {CONTACT_EMAIL}
+                  </a>
+                ) : (
+                  <p className="text-ink-700">Use the form above - it comes straight to me.</p>
+                )}
               </div>
               <div>
                 <h3
@@ -267,7 +303,7 @@ export default function ContactPage() {
 }
 
 const inputClass =
-  'w-full px-4 py-3 border border-ink-200 bg-white focus:border-ink-900 focus:outline-none transition-colors duration-200';
+  'w-full px-4 py-3 border border-ink-200 bg-white focus:border-ink-900 focus:outline-hidden transition-colors duration-200';
 
 function Field({
   label,

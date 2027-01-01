@@ -137,7 +137,7 @@ export default function HeroCollage() {
                 alt={card.alt}
                 fill
                 sizes="(max-width: 1024px) 60vw, 30vw"
-                className="object-cover transition-transform duration-[600ms] group-hover:scale-[1.07]"
+                className="object-cover transition-transform duration-600 group-hover:scale-[1.07]"
                 style={{ transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)' }}
                 priority={i < 2}
               />

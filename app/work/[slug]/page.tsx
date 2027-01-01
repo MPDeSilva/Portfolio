@@ -4,7 +4,6 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { useState } from "react";
 import {
   getProjectBySlug,
   getNextProject,
@@ -14,11 +13,10 @@ import VideoPlayer from "@/components/VideoPlayer";
 
 export default function ProjectPage() {
   const params = useParams();
-  const slug = typeof params.slug === "string" ? params.slug : params.slug[0];
+  const slug = (Array.isArray(params.slug) ? params.slug[0] : params.slug) ?? "";
   const project = getProjectBySlug(slug);
   const nextProject = getNextProject(slug);
   const previousProject = getPreviousProject(slug);
-  const [selectedImage, setSelectedImage] = useState<number>(0);
 
   if (!project) {
     return (
@@ -47,7 +45,7 @@ export default function ProjectPage() {
               initial={{ y: 20, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="aspect-video bg-gray-100 rounded-sm overflow-hidden mb-12 mx-auto"
+              className="aspect-video bg-gray-100 rounded-xs overflow-hidden mb-12 mx-auto"
             >
               <VideoPlayer videoId={project.details.video || ""} />
             </motion.div>
@@ -222,7 +220,7 @@ export default function ProjectPage() {
                     alt={`${project.title} ${index + 1}`}
                     width={600}
                     height={400}
-                    className="w-full h-auto object-cover rounded-sm"
+                    className="w-full h-auto object-cover rounded-xs"
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                 </motion.div>

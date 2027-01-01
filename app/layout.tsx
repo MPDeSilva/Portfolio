@@ -44,7 +44,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
       </head>
       <body className="min-h-screen flex flex-col bg-paper text-ink-900" suppressHydrationWarning={true}>
         <Navbar />
-        <main className="flex-grow">
+        <main className="grow">
           {children}
         </main>
         <Footer />

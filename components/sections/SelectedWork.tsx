@@ -24,16 +24,16 @@ function WorkCard({ project, feature = false }: { project: PortfolioProject; fea
             alt={project.imageAlt || project.title}
             fill
             sizes={feature ? '100vw' : '(max-width: 768px) 100vw, 50vw'}
-            className="object-cover transition-transform duration-[900ms] group-hover:scale-105"
+            className="object-cover transition-transform duration-900 group-hover:scale-105"
             style={{ transitionTimingFunction: 'cubic-bezier(0.43, 0.13, 0.23, 0.96)' }}
             priority={feature}
           />
           {/* gradient + view pill overlay */}
           <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-            <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/40 to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-black/40 to-transparent" />
           </div>
           <span
-            className="absolute right-4 bottom-4 font-mono uppercase text-white bg-black/45 backdrop-blur-sm rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            className="absolute right-4 bottom-4 font-mono uppercase text-white bg-black/45 backdrop-blur-xs rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
             style={{ fontSize: 10, letterSpacing: '.1em', padding: '.5rem .8rem' }}
           >
             View case →
@@ -75,7 +75,7 @@ export default function SelectedWork() {
           Selected <em className="italic text-accent-500 not-italic" style={{ fontStyle: 'italic' }}>work</em>.
         </Reveal>
         <Reveal as="span" className="font-mono uppercase text-ink-400" style={{ fontSize: 11, letterSpacing: '.12em' }}>
-          2021 - 2026 · 30+ shipped
+          2021 - 2027 · 30+ shipped
         </Reveal>
       </div>
 

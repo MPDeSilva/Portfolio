@@ -35,7 +35,7 @@ export default function Navbar() {
     <>
       <header
         data-stuck={stuck || undefined}
-        className={`sticky top-0 z-[60] bg-white/[.78] backdrop-blur-[14px] transition-[border-color] duration-200 ${
+        className={`sticky top-0 z-60 bg-white/78 backdrop-blur-[14px] transition-[border-color] duration-200 ${
           stuck ? 'border-b border-ink-200' : 'border-b border-transparent'
         }`}
       >
@@ -98,12 +98,12 @@ export default function Navbar() {
       {/* Mobile drawer */}
       <div
         onClick={() => setOpen(false)}
-        className={`md:hidden fixed inset-0 z-[55] bg-black/40 backdrop-blur-sm transition-opacity duration-300 ${
+        className={`md:hidden fixed inset-0 z-55 bg-black/40 backdrop-blur-xs transition-opacity duration-300 ${
           open ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
       />
       <aside
-        className={`md:hidden fixed top-0 right-0 h-full z-[58] bg-white shadow-2xl transition-transform duration-[400ms] ease-out-soft`}
+        className={`md:hidden fixed top-0 right-0 h-full z-58 bg-white shadow-2xl transition-transform duration-400 ease-out-soft`}
         style={{
           width: 'min(80vw, 360px)',
           transform: open ? 'translateX(0)' : 'translateX(100%)',

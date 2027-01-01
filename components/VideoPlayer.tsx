@@ -2,7 +2,7 @@
 
 import dynamic from 'next/dynamic'
 
-const Plyr = dynamic(() => import('plyr-react'), { ssr: false })
+const Plyr = dynamic(() => import('plyr-react').then((mod) => mod.Plyr), { ssr: false })
 
 interface VideoPlayerProps {
   videoId: string
