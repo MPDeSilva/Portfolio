@@ -3,7 +3,10 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import Reveal from '@/components/Reveal';
-import { portfolioDataDesc, PortfolioProject } from '@/lib/portfolioData';
+import { getProjectBySlug, PortfolioProject } from '@/lib/portfolioData';
+
+// Homepage projects in display order. The first is the large feature.
+const SELECTED_SLUGS = ['amplifly', 'pixel-party', 'kindkondr', 'wristguard-london', 'hiddenwave'];
 
 function WorkCard({ project, feature = false }: { project: PortfolioProject; feature?: boolean }) {
   const tags = project.technologies?.slice(0, 4).join(' · ') || project.description;
@@ -65,8 +68,9 @@ function WorkCard({ project, feature = false }: { project: PortfolioProject; fea
 }
 
 export default function SelectedWork() {
-  const featured = portfolioDataDesc.find((p) => p.slug === 'amplifly') ?? portfolioDataDesc[0];
-  const rest = portfolioDataDesc.filter((p) => p.slug !== featured.slug).slice(0, 4);
+  const [featured, ...rest] = SELECTED_SLUGS.map(getProjectBySlug).filter(
+    (p): p is PortfolioProject => p !== undefined
+  );
 
   return (
     <section id="work" className="wrap section-pad">
