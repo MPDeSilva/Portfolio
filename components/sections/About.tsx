@@ -6,7 +6,7 @@ import Reveal from '@/components/Reveal';
 
 const STATS = [
   { n: '30', suffix: '+', label: 'Projects shipped' },
-  { n: '4', suffix: 'yrs', label: 'Professional experience' },
+  { n: '5', suffix: 'yrs', label: 'Professional experience' },
   { n: '90', suffix: '+', label: 'Lighthouse scores' },
 ];
 
@@ -14,7 +14,7 @@ export default function About() {
   return (
     <section id="about" className="border-t border-ink-200 section-pad">
       <div
-        className="wrap grid items-start grid-cols-1 lg:[grid-template-columns:.85fr_1.15fr]"
+        className="wrap grid items-start grid-cols-1 lg:grid-cols-[.85fr_1.15fr]"
         style={{ gap: 'clamp(2rem, 5vw, 5rem)' }}
       >
         <Reveal className="relative">
@@ -49,7 +49,7 @@ export default function About() {
             I&rsquo;m Milinda - a London-based developer building digital experiences that blend considered design with robust engineering. My work spans enterprise clients, fintech and ambitious independent products.
           </p>
           <p className="text-ink-600 mb-6" style={{ maxWidth: '56ch', fontSize: 18, lineHeight: 1.6 }}>
-            Most recently at TEAM LEWIS I engineered websites and digital campaigns for clients including Northern Data, Colt Data Centres and Ada Infrastructure, and co-built a suite of internal AI tools. Now I&rsquo;m taking on select freelance projects.
+            I&rsquo;m currently a Group IT Developer at Air Business, building logistics and events platforms. Before that, at TEAM LEWIS, I engineered websites and digital campaigns for clients including Northern Data, Colt Data Centres and Ada Infrastructure, and co-built a suite of internal AI tools. I also take on select freelance projects through MDS Studio.
           </p>
           <Link
             href="/contact"

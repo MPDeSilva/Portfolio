@@ -25,10 +25,13 @@ export default function AboutPage() {
         "Java",
         "Node.js",
         "Express",
+        "NestJS",
         "React Native",
         "React Testing Library",
         "Playwright",
         "Jest",
+        "Vitest",
+        "Zod",
         "Postman",
       ],
     },
@@ -42,6 +45,9 @@ export default function AboutPage() {
         "SSMS",
         "SPSS",
         "Firebase",
+        "PostgreSQL",
+        "Supabase",
+        "Redis (Upstash)",
       ],
     },
     {
@@ -52,18 +58,27 @@ export default function AboutPage() {
       category: "Project Management & Collaboration",
       items: [
         "Jira",
+        "Wrike",
         "Linear",
         "Notion",
         "Confluence",
         "GitHub",
+        "GitHub Actions",
         "GitLab",
         "TeamCity",
+        "Docker",
+        "Azure",
         "Vercel",
         "Netlify",
         "Cloudflare",
         "Google Apps",
         "MS 365",
         "Prismic",
+        "Sanity",
+        "Resend",
+        "SendGrid",
+        "Stripe",
+        "Aikido",
         "WordPress",
         "Sitecore",
         "Intercom",
@@ -129,7 +144,7 @@ export default function AboutPage() {
               </p>
               
               <p>
-                If we sound like a good match, please pop me an email to say hi.
+                If we sound like a good match, please send me a message to say hi.
               </p>
             </div>
 
@@ -178,7 +193,7 @@ export default function AboutPage() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="relative aspect-[4/5] bg-gray-100 rounded-sm overflow-hidden"
+            className="relative aspect-4/5 bg-gray-100 rounded-xs overflow-hidden"
           >
             <Image
               src="/images/profile/milinda.jpg"
@@ -238,6 +253,92 @@ export default function AboutPage() {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="grid md:grid-cols-4 gap-6"
             >
+              <div className="text-sm text-gray-500">03/2026 - Present</div>
+              <div className="md:col-span-3">
+                <h3 className="text-lg font-medium mb-2">
+                  Group IT Developer
+                </h3>
+                <p className="text-gray-600 mb-2">Air Business Limited</p>
+                <ul className="text-gray-700 leading-relaxed">
+                  <br></br>
+                  <li>
+                    <span className="font-bold">Full-stack delivery:</span>{" "}
+                    Own delivery across logistics and events platforms, from Jira ticket to production release, using NestJS, Next.js, React, TypeScript, Tailwind CSS, MySQL, Docker and Azure.
+                  </li>
+                  <br></br>
+                  <li>
+                    <span className="font-bold">VAS (Virtual Address System):</span>{" "}
+                    Built the revenue flow end to end, including Stripe payments, automated payment chasing, rate cards and duties and taxes pricing, plus parcel consolidation, return and redirect flows. Now building a white-label, multi-language consumer portal for postal operators.
+                  </li>
+                  <br></br>
+                  <li>
+                    <span className="font-bold">Mylo (Events Portal):</span>{" "}
+                    Delivered quoting and PDF documents with digital sign-off, a Kanban task board, a phone-first operator app and real-time notifications.
+                  </li>
+                  <br></br>
+                  <li>
+                    <span className="font-bold">Control Tower:</span>{" "}
+                    Designed a config-driven widget architecture for operational dashboards and led a UI and design system overhaul.
+                  </li>
+                  <br></br>
+                  <li>
+                    <span className="font-bold">Security:</span>{" "}
+                    Strengthened access control, audit logging and security headers, introduced automated security scanning on pull requests, and helped put ISO 27001 ways of working into practice.
+                  </li>
+                  <br></br>
+                  <li>
+                    <span className="font-bold">Ways of working:</span>{" "}
+                    Introduced pre-commit checks, accessibility and unit test gates and a standard pull request format, documented team standards, and championed code review, test-driven development and safe AI-assisted development.
+                  </li>
+                  <br></br>
+                </ul>
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: -20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6, delay: 0.7 }}
+              className="grid md:grid-cols-4 gap-6"
+            >
+              <div className="text-sm text-gray-500">10/2023 - Present</div>
+              <div className="md:col-span-3">
+                <h3 className="text-lg font-medium mb-2">
+                  Freelance Developer &amp; Technical and Digital Project Consultant
+                </h3>
+                <p className="text-gray-600 mb-2">MDS Studio (Self-Employed)</p>
+                <ul className="text-gray-700 leading-relaxed">
+                  <br></br>
+                  <li>
+                    <span className="font-bold">Client work:</span>{" "}
+                    Work with clients across varied industries, including private tutoring company Summit Learning and emergency lighting specialist Emtron Technologies.
+                  </li>
+                  <br></br>
+                  <li>
+                    <span className="font-bold">Digital solutions:</span>{" "}
+                    Deliver websites, internal tools and digital marketing campaigns that help clients align technology with their business goals.
+                  </li>
+                  <br></br>
+                  <li>
+                    <span className="font-bold">Technical documentation:</span>{" "}
+                    Write specifications, scope documents and handover materials that keep engineering, design and commercial teams aligned.
+                  </li>
+                  <br></br>
+                  <li>
+                    <span className="font-bold">Delivery and communication:</span>{" "}
+                    Work closely with design, development and commercial stakeholders to keep projects moving, improve workflows and strengthen client relationships.
+                  </li>
+                  <br></br>
+                </ul>
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: -20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6, delay: 0.6 }}
+              className="grid md:grid-cols-4 gap-6"
+            >
               <div className="text-sm text-gray-500">03/2025 - 10/2025</div>
               <div className="md:col-span-3">
                 <h3 className="text-lg font-medium mb-2">
@@ -278,50 +379,6 @@ export default function AboutPage() {
                     teams; designed technical interview tasks and
                     work‑experience programming exercises to support recruitment
                     and onboarding.
-                  </li>
-                  <br></br>
-                </ul>
-              </div>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.7 }}
-              className="grid md:grid-cols-4 gap-6"
-            >
-              <div className="text-sm text-gray-500">10/2023 - Present</div>
-              <div className="md:col-span-3">
-                <h3 className="text-lg font-medium mb-2">
-                  Technical/Digital Project Consultant
-                </h3>
-                <p className="text-gray-600 mb-2">Freelancer/Self-Employed</p>
-                <ul className="text-gray-700 leading-relaxed">
-                  <br></br>
-                  <li>
-                    <span className="font-bold">
-                      Digital Business Development:
-                    </span>{" "}
-                    Provided consultancy services helping clients develop and
-                    deploy websites and digital marketing campaigns, enhancing
-                    their online presence and supporting business growth
-                    strategies.
-                  </li>
-                  <br></br>
-                  <li>
-                    <span className="font-bold">Technical Documentation:</span>{" "}
-                    Authored detailed project specifications, scope documents,
-                    and process workflows to ensure clear understanding among
-                    stakeholders and facilitate smooth project execution.
-                  </li>
-                  <br></br>
-                  <li>
-                    <span className="font-bold">
-                      Client Relationship Management:
-                    </span>{" "}
-                    Acted as a liaison between technical teams and business
-                    clients to translate requirements and manage expectations,
-                    supporting project scope and delivery timelines.
                   </li>
                   <br></br>
                 </ul>

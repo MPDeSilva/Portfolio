@@ -46,7 +46,7 @@ export default function FaqList() {
               </span>
             </button>
             <div
-              className="overflow-hidden transition-[max-height] duration-[400ms]"
+              className="overflow-hidden transition-[max-height] duration-400"
               style={{ maxHeight: isOpen ? 400 : 0, transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)' }}
             >
               <p className="text-ink-500 pb-5 max-w-[64ch]" style={{ fontSize: 16, lineHeight: 1.6 }}>

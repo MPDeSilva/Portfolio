@@ -17,7 +17,7 @@ export default function HireBanner() {
                 className="inline-block w-[7px] h-[7px] rounded-full bg-[#16a34a] animate-pulse-dot"
                 aria-hidden
               />
-              Available for freelance - 2026
+              Available for freelance - 2027
             </span>
             <h2
               className="font-heading mt-4 mb-3 text-paper"

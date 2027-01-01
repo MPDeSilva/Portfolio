@@ -3,13 +3,13 @@
 import Reveal from '@/components/Reveal';
 
 const ROW_1 = [
-  'JavaScript', 'TypeScript', 'React', 'Next.js', 'Node.js', 'Express',
+  'JavaScript', 'TypeScript', 'React', 'Next.js', 'Node.js', 'NestJS', 'Express',
   'Python', 'HTML5', 'CSS3', 'SASS', 'Tailwind CSS', 'Framer Motion',
 ];
 const ROW_2 = [
-  'PostgreSQL', 'MongoDB', 'Prisma', 'Supabase', 'Neo4j', 'Redis',
-  'Firebase', 'HubSpot', 'Sitecore', 'WordPress', 'Prismic', 'Stripe',
-  'Docker', 'Git', 'Vercel', 'Jest',
+  'PostgreSQL', 'MySQL', 'MongoDB', 'Prisma', 'Supabase', 'Neo4j', 'Redis',
+  'Firebase', 'HubSpot', 'Sitecore', 'WordPress', 'Prismic', 'Sanity', 'Stripe',
+  'Docker', 'Azure', 'Git', 'Vercel', 'GitHub Actions', 'Jest', 'Vitest', 'Playwright',
 ];
 
 const STACK = [
@@ -23,11 +23,11 @@ const STACK = [
   },
   {
     kicker: 'Backend & Data',
-    items: ['Node.js · Express', 'PostgreSQL · MongoDB', 'Prisma · Supabase · Neo4j', 'REST APIs & Auth'],
+    items: ['Node.js · NestJS · Express', 'PostgreSQL · MySQL · MongoDB', 'Prisma · Supabase · Neo4j', 'REST APIs, Realtime & Auth'],
   },
   {
     kicker: 'Platforms & AI',
-    items: ['HubSpot · Sitecore · WordPress', 'Vercel · Docker · Git', 'SEO · AIO · GEO & Analytics', 'Multi-model AI tooling'],
+    items: ['HubSpot · Sitecore · WordPress · Sanity', 'Azure · Vercel · Docker · Git', 'SEO · AIO · GEO & Analytics', 'Multi-model AI tooling'],
   },
 ];
 

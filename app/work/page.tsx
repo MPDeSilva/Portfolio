@@ -18,7 +18,7 @@ export default function WorkIndex() {
             className="font-mono uppercase text-ink-400"
             style={{ fontSize: 11, letterSpacing: '.12em' }}
           >
-            Portfolio · 2021 - 2025
+            Portfolio · 2021 - 2027
           </Reveal>
           <Reveal
             as="span"

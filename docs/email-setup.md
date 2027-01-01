@@ -72,7 +72,22 @@ That's it — the visitor gets the branded thank-you, you get the lead in Gmail,
 
 ---
 
-## 5. Field names
+## 5. Show a public address (optional)
+The site shows no email address until you set this, and visitors use the form instead. Once `hello@mdsstudio.london` exists and forwards to you:
+```
+NEXT_PUBLIC_CONTACT_EMAIL=hello@mdsstudio.london
+```
+Then redeploy, because the value is built into the site. It does two things:
+- shows the address on the contact page
+- turns on the confirmation email to visitors, sent from that address
+
+Until then confirmations stay off, because they would reveal your private inbox. Your SMTP provider must be allowed to send as this address. Gmail replaces the From with your Gmail address unless you have verified `hello@mdsstudio.london` under **Settings > Accounts > Send mail as**.
+
+**Never put a personal address in `NEXT_PUBLIC_CONTACT_EMAIL`.** It is visible to everyone. Your private inbox belongs in `OWNER_INBOX` only.
+
+---
+
+## 6. Field names
 The templates read: `name`, `email`, `project`, `budget`, `message`. `name`/`email`/`message` are required; `project`/`budget` are optional and hide themselves if empty. Rename in `mailer.js` if your form uses different keys.
 
 ## Quick sanity checklist

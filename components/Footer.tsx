@@ -1,9 +1,11 @@
 'use client';
 
+import Link from 'next/link';
+
 const SOCIALS = [
   { name: 'GitHub', href: 'https://github.com/MPDeSilva' },
   { name: 'LinkedIn', href: 'https://www.linkedin.com/in/milinda-de-silva/' },
-  { name: 'Email', href: 'mailto:milindapds@hotmail.com' },
+  { name: 'Contact', href: '/contact' },
 ];
 
 export default function Footer() {
@@ -18,7 +20,7 @@ export default function Footer() {
         </span>
         <div className="flex gap-6">
           {SOCIALS.map((s) => (
-            <a
+            <Link
               key={s.name}
               href={s.href}
               target={s.href.startsWith('http') ? '_blank' : undefined}
@@ -27,7 +29,7 @@ export default function Footer() {
               style={{ fontSize: 11, letterSpacing: '.05em' }}
             >
               {s.name}
-            </a>
+            </Link>
           ))}
         </div>
       </div>

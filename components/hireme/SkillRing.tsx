@@ -19,7 +19,7 @@ export default function SkillRing() {
       style={{ minHeight: 340, perspective: '1100px' }}
     >
       <div
-        className="relative motion-reduce:[animation:none]"
+        className="relative motion-reduce:animate-none"
         style={{
           width: 200,
           height: 200,
@@ -30,7 +30,7 @@ export default function SkillRing() {
         {CHIPS.map((chip, i) => (
           <div
             key={chip.label}
-            className={`absolute top-1/2 left-1/2 flex items-center justify-center font-mono rounded-full shadow-sm ${
+            className={`absolute top-1/2 left-1/2 flex items-center justify-center font-mono rounded-full shadow-xs ${
               chip.blue
                 ? 'bg-accent-500 text-white border border-accent-500'
                 : 'bg-white/90 text-ink-700 border border-ink-200'

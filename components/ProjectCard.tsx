@@ -28,7 +28,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, index }) => {
       className="group cursor-pointer"
     >
       <Link href={`/work/${project.slug}`}>
-        <div className="relative overflow-hidden bg-gray-100 aspect-square rounded-sm">
+        <div className="relative overflow-hidden bg-gray-100 aspect-square rounded-xs">
           <motion.div
             whileHover={{ scale: 1.1 }}
             transition={{ duration: 0.6, ease: [0.43, 0.13, 0.23, 0.96] }}

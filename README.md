@@ -2,7 +2,7 @@
 
 
 
-A modern, responsive portfolio website showcasing software and web development work, built with Next.js 14 and TypeScript.A minimalist and elegant portfolio website built with Next.js, Tailwind CSS, and Framer Motion.
+A modern, responsive portfolio website showcasing software and web development work, built with Next.js 16 and TypeScript.A minimalist and elegant portfolio website built with Next.js, Tailwind CSS, and Framer Motion.
 
 
 
@@ -32,7 +32,7 @@ Visit the live website: [HERE](https://portfolio-kappa-five-70.vercel.app/)- �
 
 - **Custom Typography** - Beautiful font pairing with Orpheus Pro and Adobe Garamond Pro
 
-- **Smooth Animations** - Powered by Framer Motion for delightful interactions- **Framework:** Next.js 14
+- **Smooth Animations** - Powered by Framer Motion for delightful interactions- **Framework:** Next.js 16
 
 - **Mobile-First** - Progressive enhancement approach with mobile optimization- **Styling:** Tailwind CSS
 
@@ -40,7 +40,7 @@ Visit the live website: [HERE](https://portfolio-kappa-five-70.vercel.app/)- �
 
 ### 🛠️ Technical Features- **Email:** Nodemailer
 
-- **Next.js 14** - Latest App Router with server-side rendering- **Language:** TypeScript
+- **Next.js 16** - Latest App Router with server-side rendering- **Language:** TypeScript
 
 - **TypeScript** - Type-safe development for better code quality
 
@@ -76,15 +76,15 @@ cd portfolio-website
 
 ### Frontend2. Install dependencies:
 
-- **Framework**: Next.js 14.0.4```bash
+- **Framework**: Next.js 16.5.3```bash
 
 - **Language**: TypeScriptnpm install
 
-- **Styling**: Tailwind CSS 3.4.18# or
+- **Styling**: Tailwind CSS 4.3.5# or
 
-- **Animations**: Framer Motion 12.23.24yarn install
+- **Animations**: Framer Motion 15.1.0yarn install
 
-- **Video Player**: Plyr 3.8.3 + Plyr React 5.3.0```
+- **Video Player**: Plyr 3.8.5 + Plyr React 6.0.0```
 
 
 
@@ -118,7 +118,7 @@ cd portfolio-website
 
 portfolio-website/- Generate an app-specific password
 
-├── app/                          # Next.js 14 App Router- Use this password in `EMAIL_PASS`
+├── app/                          # Next.js 16 App Router- Use this password in `EMAIL_PASS`
 
 │   ├── about/                    # About page
 
@@ -411,7 +411,7 @@ While this is a personal portfolio, suggestions and improvements are welcome:
 ## 📬 Contact
 
 **Milinda Prasan De Silva**
-- Email: [milindapds@hotmail.com](mailto:milindapds@hotmail.com)
+- Contact: [mdsstudio.london/contact](https://www.mdsstudio.london/contact)
 - LinkedIn: [milinda-de-silva](https://www.linkedin.com/in/milinda-de-silva/)
 - GitHub: [@MPDeSilva](https://github.com/MPDeSilva)
 - Work GitHub: [@MiliDS-Lewis](https://github.com/MiliDS-Lewis)
