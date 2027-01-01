@@ -1,11 +1,17 @@
 'use client';
 
 import { useState } from 'react';
+import { SERVICES, fromPrice, gbp } from '@/lib/pricing';
+
+const startingPrice = (value: string) => {
+  const service = SERVICES.find((s) => s.value === value);
+  return service ? gbp(fromPrice(service)) : '';
+};
 
 const FAQS = [
   {
     q: 'How much will my project actually cost?',
-    a: "The estimator above gives an honest ballpark. The final figure depends on scope and detail, which we'll nail down together on a call - and I'll always give you a fixed quote before we start, so there are no surprises.",
+    a: `Small projects start from around ${startingPrice('Marketing / landing site')} for a landing site and ${startingPrice('Web app / full-stack')} for a web app, excluding VAT. The estimator above gives a ballpark for your own mix. The final figure depends on scope, and I'll always give you a fixed quote before we start, so there are no surprises.`,
   },
   {
     q: 'How long do projects take?',
@@ -14,6 +20,14 @@ const FAQS = [
   {
     q: 'Do you work with people outside London?',
     a: 'Absolutely. I work remotely with clients anywhere and meet in person around London when it helps. Time zones have never been a problem.',
+  },
+  {
+    q: 'What is MDS Studio?',
+    a: "MDS Studio is the London-based web development studio of Milinda De Silva, a full-stack developer. I build websites, web apps and AI tools, and you work directly with me from the first call to launch.",
+  },
+  {
+    q: 'What technologies do you use?',
+    a: 'Mostly Next.js, React and TypeScript, with NestJS or Node.js behind them and Tailwind CSS for styling. For content, I work with Sanity, Prismic, WordPress, HubSpot and Sitecore.',
   },
   {
     q: 'What happens after launch?',

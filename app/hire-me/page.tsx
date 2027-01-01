@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getBrand } from '@/lib/brand';
+import { pageMetadata, servicesJsonLd } from '@/lib/seo';
+import JsonLd from '@/components/JsonLd';
 import Image from 'next/image';
 import Reveal from '@/components/Reveal';
 import PriceEstimator from '@/components/hireme/PriceEstimator';
@@ -9,7 +11,7 @@ import FaqList from '@/components/hireme/FaqList';
 
 export async function generateMetadata(): Promise<Metadata> {
   const brand = await getBrand();
-  return { title: brand.hireTitle, description: brand.hireDescription };
+  return pageMetadata(brand, { title: brand.hireTitle, description: brand.hireDescription, path: '/hire-me' });
 }
 
 const WHY = [
@@ -56,6 +58,7 @@ function SecHead({ eyebrow, title, body }: { eyebrow: string; title: React.React
 export default function HireMePage() {
   return (
     <>
+      <JsonLd data={servicesJsonLd} />
       {/* HERO */}
       <section className="wrap" style={{ paddingBlock: 'clamp(3rem, 7vw, 6rem) clamp(2.5rem, 6vw, 5rem)' }}>
         <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_.85fr] gap-10 lg:gap-16 items-center">

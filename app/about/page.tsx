@@ -259,38 +259,31 @@ export default function AboutPage() {
                   Group IT Developer
                 </h3>
                 <p className="text-gray-600 mb-2">Air Business Limited</p>
-                <ul className="text-gray-700 leading-relaxed">
-                  <br></br>
+                <ul className="text-gray-700 leading-relaxed space-y-6 mt-6 mb-6">
                   <li>
                     <span className="font-bold">Full-stack delivery:</span>{" "}
                     Own delivery across logistics and events platforms, from Jira ticket to production release, using NestJS, Next.js, React, TypeScript, Tailwind CSS, MySQL, Docker and Azure.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">VAS (Virtual Address System):</span>{" "}
                     Built the revenue flow end to end, including Stripe payments, automated payment chasing, rate cards and duties and taxes pricing, plus parcel consolidation, return and redirect flows. Now building a white-label, multi-language consumer portal for postal operators.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Mylo (Events Portal):</span>{" "}
                     Delivered quoting and PDF documents with digital sign-off, a Kanban task board, a phone-first operator app and real-time notifications.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Control Tower:</span>{" "}
                     Designed a config-driven widget architecture for operational dashboards and led a UI and design system overhaul.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Security:</span>{" "}
                     Strengthened access control, audit logging and security headers, introduced automated security scanning on pull requests, and helped put ISO 27001 ways of working into practice.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Ways of working:</span>{" "}
                     Introduced pre-commit checks, accessibility and unit test gates and a standard pull request format, documented team standards, and championed code review, test-driven development and safe AI-assisted development.
                   </li>
-                  <br></br>
                 </ul>
               </div>
             </motion.div>
@@ -307,28 +300,23 @@ export default function AboutPage() {
                   Freelance Developer &amp; Technical and Digital Project Consultant
                 </h3>
                 <p className="text-gray-600 mb-2">MDS Studio (Self-Employed)</p>
-                <ul className="text-gray-700 leading-relaxed">
-                  <br></br>
+                <ul className="text-gray-700 leading-relaxed space-y-6 mt-6 mb-6">
                   <li>
                     <span className="font-bold">Client work:</span>{" "}
                     Work with clients across varied industries, including private tutoring company Summit Learning and emergency lighting specialist Emtron Technologies.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Digital solutions:</span>{" "}
                     Deliver websites, internal tools and digital marketing campaigns that help clients align technology with their business goals.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Technical documentation:</span>{" "}
                     Write specifications, scope documents and handover materials that keep engineering, design and commercial teams aligned.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Delivery and communication:</span>{" "}
                     Work closely with design, development and commercial stakeholders to keep projects moving, improve workflows and strengthen client relationships.
                   </li>
-                  <br></br>
                 </ul>
               </div>
             </motion.div>
@@ -345,8 +333,7 @@ export default function AboutPage() {
                   Full Stack Software Developer
                 </h3>
                 <p className="text-gray-600 mb-2">Team Lewis</p>
-                <ul className="text-gray-700 leading-relaxed">
-                  <br></br>
+                <ul className="text-gray-700 leading-relaxed space-y-6 mt-6 mb-6">
                   <li>
                     <span className="font-bold">Client projects:</span>{" "}
                     Engineered and maintained responsive, accessible websites
@@ -355,14 +342,12 @@ export default function AboutPage() {
                     Centre and Ada Infrastructure, as well as for charitable
                     organisations supported through the TEAM LEWIS Foundation.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">CMS & deployment:</span> Managed
                     content and functionality across HubSpot, WordPress and
                     Sitecore; integrated Figma designs into production code and
                     deployed to cloud platforms like Cloudflare and Vercel.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">AI tools:</span> Co‑developed a
                     suite of internal AI applications, including Sidekick (a
@@ -371,7 +356,6 @@ export default function AboutPage() {
                     micro‑tools, enabling colleagues to harness generative AI in
                     daily work.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Documentation & training:</span>{" "}
                     Authored detailed documentation and created handover
@@ -380,7 +364,6 @@ export default function AboutPage() {
                     work‑experience programming exercises to support recruitment
                     and onboarding.
                   </li>
-                  <br></br>
                 </ul>
               </div>
             </motion.div>
@@ -397,8 +380,7 @@ export default function AboutPage() {
                   Junior Software Developer
                 </h3>
                 <p className="text-gray-600 mb-2">Ember</p>
-                <ul className="text-gray-700 leading-relaxed">
-                  <br></br>
+                <ul className="text-gray-700 leading-relaxed space-y-6 mt-6 mb-6">
                   <li>
                     <span className="font-bold">
                       Website Management & Enhancement:
@@ -408,7 +390,6 @@ export default function AboutPage() {
                     functionality additions, ensuring a seamless user
                     experience.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Full-Stack Development:</span>{" "}
                     Utilised a range of modern technologies including Initial,
@@ -417,7 +398,6 @@ export default function AboutPage() {
                     React, Typescript, JavaScript, etc. for the development of
                     the new Ember Accounting and Tax App.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">
                       Design-to-Code Translation:
@@ -425,7 +405,6 @@ export default function AboutPage() {
                     Expertly converted designs from Figma into clean, functional
                     code, maintaining design integrity and user experience.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">
                       Cross-Platform & Responsiveness:
@@ -434,14 +413,12 @@ export default function AboutPage() {
                     optimised for mobile devices and various platforms while
                     maintaining responsiveness across all screen sizes.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Web Optimisation:</span>{" "}
                     Spearheaded efforts to optimise the company website for
                     performance, usability, and SEO, leading to enhanced user
                     engagement and increased web traffic.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">
                       Security & Tracking Enhancement:
@@ -450,14 +427,12 @@ export default function AboutPage() {
                     measures across the company website and the company app,
                     fortifying the sites and app’s integrity and data accuracy.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Data-Driven Development:</span>{" "}
                     Conducted comprehensive analytics and A/B testing to
                     identify user preferences and behaviours, informing
                     development strategies and optimising user experience.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">
                       Application Development Contributor:
@@ -467,7 +442,6 @@ export default function AboutPage() {
                     frameworks to ensure the app's functionality and
                     reliability, following accessibility and WCAG guidelines.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Documentation Leadership:</span>{" "}
                     Authored comprehensive documentation for both the website
@@ -475,7 +449,6 @@ export default function AboutPage() {
                     knowledge base that streamlined onboarding and facilitated
                     ongoing maintenance.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">
                       Content Management Innovation:
@@ -485,7 +458,6 @@ export default function AboutPage() {
                     and updating web pages, thereby boosting website agility and
                     collaborative productivity.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">
                       Cultural Stewardship & Event Management:
@@ -511,22 +483,19 @@ export default function AboutPage() {
                   Information Technology Specialist
                 </h3>
                 <p className="text-gray-600 mb-2">Lanistar Limited</p>
-                <ul className="text-gray-700 leading-relaxed">
-                  <br></br>
+                <ul className="text-gray-700 leading-relaxed space-y-6 mt-6 mb-6">
                   <li>
                     <span className="font-bold">Comprehensive IT Support:</span>{" "}
                     Orchestrated the setup, management, and maintenance of all
                     company hardware and software, while executing regular
                     security audits and updates.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Network Infrastructure:</span>{" "}
                     Engineered and deployed an office-wide, high-speed network,
                     optimising connectivity and traffic load through specialist
                     hardware.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">
                       Cross-functional collaboration:
@@ -536,7 +505,6 @@ export default function AboutPage() {
                     of quality control measures that heightened operational
                     efficiency and workflow cohesion.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Regulatory Compliance:</span>{" "}
                     Ensured rigorous compliance with Data Protection Act (DPA)
@@ -544,7 +512,6 @@ export default function AboutPage() {
                     oversight in legal and compliance matters, mitigating risks,
                     and fortifying data security protocols.
                   </li>
-                  <br></br>
                 </ul>
               </div>
             </motion.div>
@@ -559,8 +526,7 @@ export default function AboutPage() {
               <div className="md:col-span-3">
                 <h3 className="text-lg font-medium mb-2">Software Engineer</h3>
                 <p className="text-gray-600 mb-2">Lucas Systems</p>
-                <ul className="text-gray-700 leading-relaxed">
-                  <br></br>
+                <ul className="text-gray-700 leading-relaxed space-y-6 mt-6 mb-6">
                   <li>
                     <span className="font-bold">Warehouse Optimisation:</span>{" "}
                     Participated in multiple projects focused on enhancing
@@ -568,7 +534,6 @@ export default function AboutPage() {
                     of Warehouse Management Systems to drive significant
                     improvements in storage efficiency and order processing.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">Technical Proficiency:</span>{" "}
                     Utilised a suite of programming languages and software
@@ -576,14 +541,12 @@ export default function AboutPage() {
                     implementation, testing, and ongoing support of Warehouse
                     Management and Task Execution software.
                   </li>
-                  <br></br>
                   <li>
                     <span className="font-bold">System Foundation:</span>{" "}
                     Instrumental in building robust system foundations from the
                     ground up, setting the stage for scalable and sustainable
                     software solutions that meet evolving business requirements.
                   </li>
-                  <br></br>
                 </ul>
               </div>
             </motion.div>

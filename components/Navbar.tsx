@@ -44,7 +44,7 @@ export default function Navbar({ name, tagline }: { name: string; tagline: strin
           style={{ paddingBlock: 'clamp(.9rem, 2vw, 1.4rem)' }}
         >
           {/* Brand */}
-          <Link href="/" className="flex flex-col leading-none" aria-label="Home">
+          <Link href="/" className="flex flex-col leading-none">
             <span
               className="font-heading text-ink-900"
               style={{ fontSize: 'clamp(1.05rem, 2vw, 1.3rem)' }}

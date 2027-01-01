@@ -3,40 +3,7 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { BRIEF_STORAGE_KEY } from '@/lib/contact';
-
-interface ServiceOpt { value: string; price: number; }
-interface MultOpt { value: string; mult: number; subtitle: string; }
-
-const SERVICES: ServiceOpt[] = [
-  { value: 'Marketing / landing site', price: 170 },
-  { value: 'Web app / full-stack', price: 1140 },
-  { value: 'AI tool / integration', price: 150 },
-  { value: 'Knowledge base / docs', price: 80 },
-  { value: 'CMS / digital presence', price: 100 },
-  { value: 'SEO, AIO & GEO', price: 60 },
-];
-
-const SIZES: MultOpt[] = [
-  { value: 'Small', mult: 0.7, subtitle: '1-3 pages / one feature' },
-  { value: 'Medium', mult: 1, subtitle: 'Multi-page / several features' },
-  { value: 'Large', mult: 1.8, subtitle: 'Full product / platform' },
-];
-
-const TIMELINES: MultOpt[] = [
-  { value: 'Standard', mult: 1, subtitle: 'Normal scheduling' },
-  { value: 'Priority', mult: 1.35, subtitle: 'Rushed · +35%' },
-];
-
-const ADDONS: ServiceOpt[] = [
-  { value: 'Copywriting', price: 100 },
-  { value: 'Analytics & tracking', price: 80 },
-  { value: 'Accessibility audit', price: 60 },
-  { value: '3 months support', price: 90 },
-];
-
-function gbp(n: number) {
-  return `£${Math.round(n).toLocaleString('en-GB')}`;
-}
+import { ADDONS, SERVICES, SIZES, TIMELINES, gbp } from '@/lib/pricing';
 
 export default function PriceEstimator() {
   const [services, setServices] = useState<string[]>([]);
@@ -153,7 +120,7 @@ export default function PriceEstimator() {
       {/* Result panel */}
       <aside className="bg-ink-900 text-paper rounded-md p-7 lg:p-9 shadow-2xl lg:sticky lg:top-24">
         <span
-          className="font-mono uppercase text-ink-400 block mb-4"
+          className="font-mono uppercase text-ink-300 block mb-4"
           style={{ fontSize: 11, letterSpacing: '.12em' }}
         >
           Estimated investment
@@ -166,7 +133,7 @@ export default function PriceEstimator() {
             {hasSelection ? `${gbp(result.low)} - ${gbp(result.high)}` : '£0'}
           </span>
           <span
-            className="font-mono uppercase text-ink-400 mt-3 block"
+            className="font-mono uppercase text-ink-300 mt-3 block"
             style={{ fontSize: 11, letterSpacing: '.08em' }}
           >
             {hasSelection ? 'Ballpark range · ex. VAT' : 'Select a service to begin'}
@@ -175,7 +142,7 @@ export default function PriceEstimator() {
 
         <div className="mt-6 border-t border-ink-700">
           {services.length === 0 && addons.length === 0 ? (
-            <div className="py-2.5 italic text-ink-400 text-sm">Nothing selected yet.</div>
+            <div className="py-2.5 italic text-ink-300 text-sm">Nothing selected yet.</div>
           ) : (
             <>
               {services.map((v) => {
@@ -213,7 +180,7 @@ export default function PriceEstimator() {
         >
           Send me this brief
         </Link>
-        <p className="text-xs text-ink-400 mt-4 leading-relaxed">
+        <p className="text-xs text-ink-300 mt-4 leading-relaxed">
           Ballpark only - final quotes depend on scope and detail. No commitment; this just gives us a shared starting point.
         </p>
       </aside>

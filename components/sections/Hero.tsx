@@ -44,8 +44,8 @@ export default function Hero() {
           lineHeight: 0.98,
         }}
       >
-        <Reveal as="span" delay={120} className="block text-ink-900">DESIGN.</Reveal>
-        <Reveal as="span" delay={240} className="block text-outline">DEVELOP.</Reveal>
+        <Reveal as="span" delay={120} className="block text-ink-900">DESIGN.</Reveal>{' '}
+        <Reveal as="span" delay={240} className="block text-outline">DEVELOP.</Reveal>{' '}
         <Reveal
           as="span"
           delay={360}
