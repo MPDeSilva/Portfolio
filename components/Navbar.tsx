@@ -12,7 +12,7 @@ const NAV_ITEMS: NavItem[] = [
   { name: 'About', href: '/about' },
 ];
 
-export default function Navbar() {
+export default function Navbar({ name, tagline }: { name: string; tagline: string }) {
   const pathname = usePathname();
   const [stuck, setStuck] = useState(false);
   const [open, setOpen] = useState(false);
@@ -49,10 +49,10 @@ export default function Navbar() {
               className="font-heading text-ink-900"
               style={{ fontSize: 'clamp(1.05rem, 2vw, 1.3rem)' }}
             >
-              Milinda De Silva
+              {name}
             </span>
             <span className="font-mono uppercase text-ink-400 mt-1 hidden sm:block" style={{ fontSize: 10, letterSpacing: '.12em' }}>
-              Software &amp; Web Developer · London
+              {tagline}
             </span>
           </Link>
 

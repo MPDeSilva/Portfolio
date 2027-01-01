@@ -8,7 +8,7 @@ const SOCIALS = [
   { name: 'Contact', href: '/contact' },
 ];
 
-export default function Footer() {
+export default function Footer({ name }: { name: string }) {
   return (
     <footer className="border-t border-ink-200 mt-auto">
       <div className="wrap flex flex-wrap items-center justify-between gap-4" style={{ paddingBlock: '2.6rem' }}>
@@ -16,7 +16,7 @@ export default function Footer() {
           className="font-mono uppercase text-ink-500"
           style={{ fontSize: 11, letterSpacing: '.05em' }}
         >
-          © {new Date().getFullYear()} Milinda Prasan De Silva
+          © {new Date().getFullYear()} {name}
         </span>
         <div className="flex gap-6">
           {SOCIALS.map((s) => (

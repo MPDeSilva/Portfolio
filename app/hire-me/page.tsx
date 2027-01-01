@@ -1,15 +1,16 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
+import { getBrand } from '@/lib/brand';
 import Image from 'next/image';
 import Reveal from '@/components/Reveal';
 import PriceEstimator from '@/components/hireme/PriceEstimator';
 import HeroCollage from '@/components/hireme/HeroCollage';
 import FaqList from '@/components/hireme/FaqList';
 
-export const metadata = {
-  title: 'Work with Milinda - Services & Estimate',
-  description:
-    'Hire Milinda De Silva for full-stack web development, AI tools, SEO and more. Get an instant ballpark estimate.',
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const brand = await getBrand();
+  return { title: brand.hireTitle, description: brand.hireDescription };
+}
 
 const WHY = [
   { ic: '◐', title: 'Design and code', body: 'A rare hybrid - I translate Figma to pixel-perfect, accessible front-end myself, so nothing gets lost in translation.' },
